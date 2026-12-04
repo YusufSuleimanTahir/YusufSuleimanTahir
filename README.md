@@ -11,6 +11,7 @@ Each repository is a clean reimplementation written from the paper, re-run on pu
 | Repository | Paper |
 |---|---|
 | [fv-effresnet](https://github.com/YusufSuleimanTahir/fv-effresnet) | FV-EffResNet: an efficient lightweight CNN for finger vein recognition. *PeerJ Computer Science*, 2024. Re-run on FV-USM, MMCBNU_6000, SDUMLA-HMT and NUPT-FPV |
+| [fv-pad-lightweight](https://github.com/YusufSuleimanTahir/fv-pad-lightweight) | A lightweight CNN for finger vein presentation attack detection: multi-material analysis and limitations of supervised learning. *International Journal of Biometrics*, in press. Re-run on SCUT-SFVD, IDIAP and FVPAD-USM |
 
 More papers will follow as each is reimplemented and re-run. No datasets or trained weights are published; each README says where to request the data.
 
