@@ -1,29 +1,19 @@
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/MeJgB3yMMwIaHmKD4z/giphy.gif" width="100"/>
-</div>
-<div id=header align="center" >
-<div id="badges">
-  <a href="www.linkedin.com/in/yusuf-suleiman-tahir-895546a9">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="https://scholar.google.com/citations?user=WA9rmeIAAAAJ&hl=en">
-    <img src="https://img.shields.io/badge/Google Scholar-grey?style=for-the-badge&logo=Google Scholar&logoColor=white" alt="Google Scholar Badge"/>
-  </a>
-  <a href="https://medium.com/@yutaone1">
-    <img src="https://img.shields.io/badge/Medium-black?style=for-the-badge&logo=Medium&logoColor=white" alt="Meduim Badge"/>
-  </a>
-</div>
-<img src="https://komarev.com/ghpvc/?username=YusufSuleimanTahir&style=flat-square&color=blue" alt=""/>
-</div>
+### Yusuf Suleiman Tahir, PhD
 
-<p>I'm Yusuf Suleiman Tahir,</p>
+Researcher and builder: I turn biometric security and trustworthy AI research into software that businesses and institutions use. PhD, Universiti Sains Malaysia · Founder & MD, [Fattah Labs](https://fattahlabs.com), Kaduna, Nigeria.
 
-<p>ML|DL Researcher, Software Developer, Hardware Enthusiast.</p>
+**Research.** Compact networks for finger vein recognition and presentation attack detection, and honest tests of where they fail. Next: spoof detectors trained on genuine samples only, error rates across demographic groups, and what happens when ID systems fall back from fingerprint to face.
 
+**Code for my papers**
 
+Each repository is a clean reimplementation written from the paper, re-run on public databases, with the measured numbers reported next to the paper's, including where they fall short.
 
-### :fire: My Stats :
+| Repository | Paper |
+|---|---|
+| [fv-effresnet](https://github.com/YusufSuleimanTahir/fv-effresnet) | FV-EffResNet: an efficient lightweight CNN for finger vein recognition. *PeerJ Computer Science*, 2024. Re-run on FV-USM, MMCBNU_6000, SDUMLA-HMT and NUPT-FPV |
 
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=YusufSuleimanTahir&theme=tokyonight_duo&hide_border=true)](https://git.io/streak-stats)
+More papers will follow as each is reimplemented and re-run. No datasets or trained weights are published; each README says where to request the data.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YusufSuleimanTahir&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
+**Also on GitHub** · [Portfolio source](https://github.com/YusufSuleimanTahir/YusufSuleimanTahir.github.io) · Company work lives in [@fattahlabsng](https://github.com/fattahlabsng)
+
+**Links** · [Portfolio](https://yusufsuleimantahir.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=WA9rmeIAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0002-2190-1468) · [LinkedIn](https://www.linkedin.com/in/yusufsuleimantahir/) · [Fattah Labs](https://fattahlabs.com)
